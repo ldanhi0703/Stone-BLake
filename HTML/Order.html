@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đặt bàn</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body class="Order">
+    <div class="home">
+        <a href="../HTML/Cocktailbar.html">
+            <img src="../IMAGE/logotachfont.png" class="logo">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="Cocktailbar.html">Trang chủ</a></li>
+                <li><a href="About.html">Giới thiệu</a></li>
+                <li><a href="Mainmenu.html">Main menu</a></li>
+                <li><a href="Bottlemenu.html">Bottle menu</a></li>
+                <li id="order"><a href="Order.html">Đặt bàn</a></li>
+            </ul>
+        </nav>
+    </div>
+    
+    
+    
+    <div class="datbantaiquan">
+        <h1>Đặt bàn/Reservation</h1>
+        <form action="../HTML/Reserved.html" target="_self" autocomplete="off">
+            <div class="formdatban">
+                <div class="datban">
+                    <label class="same">Tên/Name*</label>
+                    <input type="text" name="username" class="user" required>
+                </div>
+                <div class="datban">
+                    <label class="same">SĐT/Phone*</label>
+                    <input type="text" name="phone" class="user" required>
+                </div>
+                <div class="datban">
+                    <label class="same">Ngày đặt bàn/Reserved date*</label>
+                    <input type="date" name="reserve" class="user" required>
+                </div>
+                <div class="datban">
+                    <label class="same">Thời gian đặt bàn/Reserved time*</label>
+                    <input type="time" name="time" class="user" required>
+                </div>
+                <div class="datban">
+                    <label class="same">Số lượng người/Amount*</label>
+                    <input type="text" name="amount"  class="user" required>
+                </div>
+                <div class="datban">
+                    <label>Yêu cầu khác/Requests</label>
+                    <input type="text" name="requests"  class="user1">
+                </div>
+            </div>
+            <input type="submit" value="GỬI/SEND" class="send">
+        </form>  
+    </div>
+    
+    <div class="footer">
+        <img src="../IMAGE/logotachfont.png" class="Logo">
+        <div>
+            <p class="f1">GIỜ MỞ CỬA</p>
+            <p class="fz">Thứ hai - Chủ nhật</p>
+            <p class="fz">18:30 - 2:00</p>
+        </div>
+        <div>
+            <p class="f1">ĐỊA CHỈ</p>
+            <p class="fz">191 Trần Văn Đang, Quận 3, TP. HCM</p>
+        </div>
+         <div>
+            <p class="f1">ĐĂNG KÝ THÔNG TIN</p>
+            <p class="fz">Nhận thông báo về các sự kiện và ưu đãi hấp dẫn sớm nhất!</p>
+            <form action="../HTML/Registered.html" target="_self" class="form" autocomplete="off">
+                <input type="text" name="username" placeholder="Email" class="nhapemail" required> 
+                <input type="submit" value="ĐĂNG KÝ" class="nutdangky"> 
+            </form>
+    </div>
+</body>
+</html>
