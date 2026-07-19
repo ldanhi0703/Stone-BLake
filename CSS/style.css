@@ -641,7 +641,13 @@ body:has(.popup:target) {
     }
 }
 
-
+@media(max-width:700px){
+    .maincontent2{
+        display:grid;
+        grid-template-columns: auto;
+        gap:30px;
+    }
+}
 @media(max-width:700px){
     
         .footer{
