@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=MonteCarlo&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+*{padding:0; margin:0; box-sizing: border-box;}
+
+
+/* ĐÂY LÀ PHẦN CLASSIC COCKTAIL */
+.classic{
+    background:black;
+    color:#ffbd59;
+    font-family: "Lora", serif;
+}
+.classic{
+     background-image:linear-gradient(rgba(0, 0, 0, 0.6)), url("../IMAGE/background2.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow-x: hidden;
+}
+/* ĐÂY LÀ PHẦN CLASSIC COCKTAIL */
+.home{
+    position: relative;
+    width: 100vw;
+    min-height: auto;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2vh 2vw;
+}
+.logo{
+    margin-top: 40px;
+    height: 200px;
+    border-radius: 50%;
+
+}
+.tieude h2{text-align: center; font-size:40px;}
+
+.tieude{
+    text-align:center;
+    font-family: "Playfair Display", serif; 
+    color:#ffbd59;
+    margin-top:30px;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.main-content1{
+   display: grid;
+   grid-template-columns: auto auto; 
+    margin: 30px;
+   gap: 30px;
+}
+hr{
+    width:94%;
+    background-color: #FFC34D;
+    border: none;
+    height: 1px;
+    margin: 20px auto;
+}
+.main-content1 .hinhruou{height:300px; width:auto; margin-left:30px;}
+.item2{line-height:2.5; margin-left:40px; font-size:18px;}
+.tieudecon{
+    font-family: "Playfair Display", serif; 
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+.hinhruou1{height:300px; width:auto; margin-left:50px;}
+.item22{line-height:2.5; margin-left:60px; font-size:18px;}
+.item23{line-height:2.5; margin-left:80px; font-size:18px;}
+.item2,.item22,.item23{font-style: italic;}
+p{font-size:17px; opacity:0.9;}
+
+.menuitem {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 60px;
+    color: white;
+  font-size: 30px;
+  text-decoration: none;
+}
+.menuitem:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+.popup {
+  position: fixed;
+  inset: 0;
+
+  display: none;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.85);
+}
+.popup:target {
+  display: flex;
+}
+
+/* Hộp nội dung */
+.popupbox {
+  position: relative;
+  width: 650px;
+  max-width: 90%;
+  max-height: 85vh;
+  overflow-y: auto;
+
+  background: #050505;
+  color: #d8a94e;
+  border: 1px solid #333;
+  border-radius: 8px;
+}
+.popupbox img {
+  display: block;
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+/* Nội dung */
+.inf {
+  padding: 25px 35px;
+}
+
+.inf h2 {
+  margin: 0 0 15px;
+  font-size: 42px;
+  font-weight: normal;
+}
+
+.inf p {
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+/* Nút đóng */
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+
+  color: white;
+  font-size: 38px;
+  text-decoration: none;
+}
+
+.close:hover {
+  color: #d8a94e;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ĐÂY LÀ PHẦN MENU BOTTLE */
+.menubottle{
+    background:black;
+    color:#ffbd59;
+    font-family: "Lora", serif;
+}
+.menubottle{
+     background-image:linear-gradient(rgba(0, 0, 0, 0.6)), url("../IMAGE/background2.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow-x: hidden;
+}
+
+.maincontent1{
+   display: grid;
+   grid-template-columns: 4fr 8fr; 
+    margin: 30px;
+   gap: 30px;
+}
+.hinhruou{height:300px; width:auto; margin-left:50px;}
+
+/* ĐÂY LÀ RESPONSIVE CHO TRANG BOTTLE MENU */
+@media(max-width:800px){
+    .maincontent1 .item2{
+        display:none;
+        text-align: center;
+    }
+    .maincontent1 .item22{display:none; text-align: center;}
+    .maincontent1 .item23{display:none; text-align: center;}
+   
+    .maincontent1{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap:30px;
+        margin: 30px 0;
+    }  
+}
+
+/* ĐÂY LÀ RESPONSIVE CHO TRANG CLASSIC COCKTAIL */
+
+@media(max-width:800px){
+    .main-content1 .item2{
+        display:none;
+        text-align: center;
+    }
+    .main-content1 .item22{display:none; text-align: center;}
+    .main-content1 .item23{display:none; text-align: center;}
+   
+    .main-content1{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap:30px;
+        margin: 30px 0;
+    }  
+}
