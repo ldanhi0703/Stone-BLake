@@ -454,10 +454,7 @@ nav a{text-decoration:none; color: white; padding: 40px;}
     display: flex;
 }
 
-body:has(.popup:target) {
-    overflow: hidden;
-    height: 100vh;
-}
+
 
 .popup:target {
   display: flex;
