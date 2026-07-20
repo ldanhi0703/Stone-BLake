@@ -720,13 +720,7 @@ nav ul{
     gap: 20p
 }
 nav a{text-decoration:none; color: white; padding: 40px;}
-#order{
-    padding-left:30px;
-    background: #FFC34D;
-    padding:10px;
-    margin:10px;
-    border-radius: 4px;
-}
+
 
 
 
@@ -734,31 +728,9 @@ nav a{text-decoration:none; color: white; padding: 40px;}
     text-align: center;
     line-height: 2;
 }
-.body h1{font-family: "Playfair Display", serif; color:#ffbd59;}
-.body p{font-style: italic; color:#ffbd59}
-.body a{text-decoration: none; color:#ffbd59}
-.body a:hover{color:white;}
 
 
-.body1{
-    display:grid;
-    grid-template-columns: 1fr 1fr;
-    color:#ffbd59;
-    max-width: 1000px;
-    margin: 0 auto;
-    line-height: 2;
-    
-}
-.tenandgia1,.tenandgia2{
-    display:flex;
-    justify-content: space-between;
-    margin:40px 0;
-    padding-left: 60px;
-    
-    padding-right: 60px;
-}
-.namemot p:hover{color:white; opacity:1;}
-.name2 p:hover{color:white; opacity:1;}
+
 
 
 
@@ -856,20 +828,6 @@ nav a{text-decoration:none; color: white; padding: 40px;}
         }
 }
 
-@media(max-width:700px){
-    .body1{
-        display:grid;
-        grid-template-columns: auto;
-        gap:30px;
-    }
-    .tenandgia1.tenandgia2{
-        display:flex;
-        justify-content: center;
-        margin:40px 0;
-        padding-left: 60px;
-        padding-right: 60px;
-    }
-}
 /* ĐÂY LÀ TRANG ORDER - LÀ TRANG ĐẶT BÀN */
 .Order{
     
